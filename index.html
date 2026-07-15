@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe List App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Recipe List</h1>
+      <p>Quickly add, view, and remove your favorite recipes.</p>
+    </header>
+
+    <main>
+      <section class="recipe-form-card">
+        <h2>Add a recipe</h2>
+        <form id="recipe-form">
+          <div class="field-group">
+            <label for="recipe-name">Name</label>
+            <input type="text" id="recipe-name" placeholder="Recipe name" required>
+          </div>
+
+          <div class="field-group">
+            <label for="recipe-description">Description</label>
+            <textarea id="recipe-description" rows="3" placeholder="Recipe description" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Add recipe</button>
+        </form>
+      </section>
+
+      <section class="recipe-list-card">
+        <div class="list-header">
+          <h2>Recipes</h2>
+          <span id="recipe-count">0 recipes</span>
+        </div>
+        <ul id="recipe-list" class="recipe-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
